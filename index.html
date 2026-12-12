@@ -28,24 +28,25 @@ code{background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;font-siz
 </style>
 </head>
 <body>
+<!-- 143 text (lane D, 1 Dec 2026): Legal's 15:07 edits E1-E11 applied, koi variant B (India packs kept; KOI_PACKS_ON is on). If Karma picks koi earn-only (A), replace the §4 koi paragraph with Legal's E6 A text. E5 left out: the usage-stats switch does not reset the install ID (resetAnalyticsData is never called). E10: no mediation partner is named, and none is in the build. Publish on submission day only. -->
 <h1>Privacy Policy</h1>
 <p class="sub">Calm Mahjong: Big Tiles</p>
-<p class="sub">Last updated: 24 November 2026</p>
+<p class="sub">Last updated: 12 December 2026</p>
 <hr>
 <p>This policy explains what happens to information when you play <strong>Calm Mahjong: Big Tiles</strong> ("the game"), an Android game published by <strong>NOONE GAMES</strong> ("we", "us").</p>
-<div class="box"><strong>In short:</strong> the game has no account of its own, we never ask for your name or email, and we run no servers that store your information. Your progress is saved on your own phone. The only information that leaves your phone is handled by Google: to show advertisements, to handle any purchase you choose to make, and, only if you sign in, by Google Play Games.</div>
+<div class="box"><strong>In short:</strong> the game has no account of its own, we never ask for your name or email, and we run no servers that store your information. Your progress is saved on your own phone. The only information that leaves your phone is handled by Google: to show advertisements, to handle any purchase you choose to make, anonymous usage statistics and crash reports (section 3a; you can turn them off), and, only if you sign in, by Google Play Games.</div>
 
 <h2>1. Information we collect ourselves</h2>
-<p><strong>None.</strong> The game has no registration and no user accounts of its own (signing in with Google Play Games is optional and handled by Google, see section 5). We do not collect, receive or store your name, email address, phone number, contacts, photos, location or any other personal information.</p>
+<p><strong>No personal information.</strong> Apart from the anonymous usage statistics and crash reports described in section 3a (which you can turn off), we collect nothing ourselves. The game has no registration and no user accounts of its own (signing in with Google Play Games is optional and handled by Google, see section 5). We do not collect, receive or store your name, email address, phone number, contacts, photos, location or any other personal information.</p>
 
 <p><strong>Problem reports, only if you choose.</strong> In Settings, "Report a problem" prepares a short plain-text report that you can copy, email to us or share. It is sent only if you choose to send it, with your own email or share app, and it contains no personal data: the game's version, your phone's model and its Android and browser versions, the screen size, which screen and board were open, the game's settings, and the last problems the game noted. It never includes your name, email address, contacts, location or anything you typed. If you email it, we receive your email address only as the sender of that email, and use the report only to fix the problem.</p>
 
 <h2>2. Information stored on your device</h2>
-<p>The game saves your progress (boards finished, your Daily Board streak, the board you are playing), your settings (tile size, theme, sound, dark mode) and a list of the looks you have unlocked, in the app's own storage on your phone. It stays on your device.</p>
+<p>The game saves your progress (boards finished, stars, your Daily Board streak, the board you are playing, your lanterns, koi, seeds and garden), your settings (tile size, theme, sound, dark mode) and a list of the looks you have unlocked, in the app's own storage on your phone. It stays on your device.</p>
 <p>Android may back this up to your Google account (a standard Android feature called Auto Backup, which you control in your phone's settings), so your progress returns on a new phone. We cannot see or access those backups. Uninstalling the game removes its saved data from your phone.</p>
 
 <h2>3. Advertising</h2>
-<p>The free game shows a small number of advertisements supplied by <strong>Google AdMob</strong>: at most one short ad every two boards, never in the middle of a board, and an optional ad if you ask for an extra hint. To show them, Google may collect and process:</p>
+<p>The free game shows a small number of advertisements supplied by <strong>Google AdMob</strong>: at most one short ad every two boards, never in the middle of a board, and an optional ad if you ask for an extra hint. There is no ad in your first 3 boards. To show them, Google may collect and process:</p>
 <ul>
 <li>your device's advertising identifier</li>
 <li>device and app information, such as model, operating system version and app version</li>
@@ -53,13 +54,28 @@ code{background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;font-siz
 <li>how you interact with the advertisements</li>
 </ul>
 <p>This is handled by Google under its own policies, not by us. We never receive your personal information from Google, only anonymous totals such as how many ads were shown. See <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. You can reset or delete your advertising identifier at any time in your phone's settings (on most phones: Settings → Google → Ads, or Settings → Security &amp; privacy → Privacy → Ads).</p>
+<p>Some extras (a hint, an undo or a shuffle, a retry, an extra try of a tile set) can be unlocked by choosing to watch a short ad. They're always your choice, with daily limits.</p>
 <p>We ask Google for ads suitable for general audiences and block gambling, dating and similar categories.</p>
 
+<h2>3a. Analytics and crash reports</h2>
+<p>To fix bugs and make the game better, the game uses these Firebase services, run by Google on our behalf. Google may not use this data for its own purposes, and we don't send your name, email or Google Play Games ID.</p>
+<table>
+<tr><th>Service</th><th>What it is for</th><th>What it gets</th></tr>
+<tr><td>Google Analytics for Firebase</td><td>Anonymous usage statistics</td><td>Which screens you open, how boards go (result, time, hints, shuffles and undos used, the Expert level you play at), settings changes, which offers you view or buy (no payment details), basic device information such as model and Android version, and a random app-install ID</td></tr>
+<tr><td>Firebase Crashlytics</td><td>Crash reports</td><td>What the game was doing when it crashed, the device model, Android version and a random Crashlytics installation ID</td></tr>
+<tr><td>Firebase Performance Monitoring</td><td>How quickly the game starts, opens boards and the Store</td><td>Timings, the device model and Android version</td></tr>
+<tr><td>Firebase Remote Config</td><td>Small game settings we can adjust without an update</td><td>A random app-install ID, the app version and the country, to pick the right settings</td></tr>
+</table>
+<p>We keep analytics data for at most 2 months; crash reports are kept by Firebase for a limited time. You can turn usage statistics, crash reports and timings off at any time in Settings → "Share anonymous usage stats". In the EU, EEA, UK and Switzerland they stay off unless you agree. Remote Config only fetches settings and does not record how you play.</p>
+<p><strong>Google Ads link.</strong> We send two anonymous events from Google Analytics for Firebase to our Google Ads account (first open, first board finished), so we can tell whether our own ads bring real players. Google signals and ads personalisation are off: no audience lists are built, and no name, email, user ID or Play Games ID is sent. This does not happen in the EU, EEA, UK or Switzerland.</p>
+<p><strong>If you are in the EU, the EEA, the UK or Switzerland.</strong> The game sends no usage statistics, crash reports, performance timings or remote settings to Google from your phone: Google Analytics for Firebase, Crashlytics, Performance Monitoring and Remote Config are switched off for you, and the 'Share anonymous usage stats' switch is not shown. Nothing from your phone is sent to our Google Ads account. The game decides this from the consent screen's region check or your device's country, before any such data could be sent. Ads from Google AdMob are shown as described in section 3, after the consent screen (Settings → Privacy choices). Purchases go through Google Play as everywhere.</p>
+
 <h2>4. In-app purchases</h2>
-<p>You can choose to buy "Remove ads", worlds, tile sets, picture packs and bundles through <strong>Google Play</strong>. Google Play handles the payment, under Google's own terms and privacy policy; the game only learns which items you own, so it can unlock them. We never see your card or bank details, or your billing address. Refunds are requested through Google Play.</p>
+<p>You can choose to buy "Remove ads", worlds, tile sets, picture packs and bundles through <strong>Google Play</strong>. Google Play handles the payment, under Google's own terms and privacy policy; the game only learns which items you own, so it can unlock them. We never see your card or bank details, or your billing address. Refunds are requested through Google Play. You can buy lantern packs (60, 180 or 540 lanterns). Lanterns are used up as you play. Refunded purchases remove the lanterns they gave.</p>
+<p>You can also get koi packs to collect items in India, the UK, Switzerland and most other countries; in the EU/EEA koi can only be earned in the game. In India, 1 koi = ₹1. Lanterns and koi have no cash value and can't be exchanged, transferred or cashed out. Refunded purchases remove the lanterns or koi they gave. A refunded garden item is removed from your garden.</p>
 
 <h2>5. Google Play Games (optional)</h2>
-<p>If you sign in with Google Play Games, your Play Games name, your game progress (saved in your own Google account) and your leaderboard scores and achievements are handled by Google Play Games under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. You can play without signing in. We don't run any server and we don't receive this data.</p>
+<p>If you sign in with Google Play Games, your Play Games name, your game progress (saved in your own Google account) and your leaderboard scores and achievements are handled by Google Play Games under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. You can play without signing in. We don't run any server and we don't receive this data. Leaderboards show other players' Google Play Games names and scores, as Google provides them.</p>
 
 <h2>6. Reminders</h2>
 <p>The optional reward reminder is scheduled on your phone itself. You can turn it off in the game's Settings or in your phone's Android settings. Nothing is sent to us.</p>
@@ -71,20 +87,27 @@ code{background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;font-siz
 <p>If you install the game from a friend's gift link, the game reads that link's gift code on your phone to open the gift. It is not sent to us or anyone else.</p>
 
 <h2>9. Advertising choices in Europe and the UK</h2>
-<p>If you are in the European Economic Area, the United Kingdom or Switzerland, the game shows a consent screen (Google's User Messaging Platform) before any personalised advertising. You may accept or decline, and change your choice later in the game's Settings ("Ad privacy choices"). Declining does not restrict any part of the game.</p>
+<p>If you are in the European Economic Area, the United Kingdom or Switzerland, the game shows a consent screen (Google's User Messaging Platform) before any personalised advertising. You may accept or decline, and change your choice later in the game's Settings ("Privacy choices"). Declining does not restrict any part of the game.</p>
 
 <h2>10. Children</h2>
 <p>The game is made for adults and is not directed at children. We do not knowingly collect information from children.</p>
 
+<h2>10a. Complaints</h2>
+<p>Email noonegames.in@gmail.com with the subject "Complaint". We reply within 2 days and aim to resolve it within 15 days.</p>
+<p>In India, if it isn't resolved, you may approach the authority named under the Promotion and Regulation of Online Gaming Act, 2025, or a consumer commission.</p>
+<p>In the EU/EEA and UK, you may also contact your national consumer authority.</p>
+
 <h2>11. Data sharing and selling</h2>
-<p>We do not sell, rent or share your personal information with anyone. We hold none to share. This applies to the privacy laws of every US state, including California.</p>
+<p>We do not sell your personal information, and we never share it for anyone else's advertising. Google AdMob (ads), Google Analytics for Firebase, Crashlytics, Performance Monitoring and Remote Config (usage statistics, crash reports, timings and settings), Google Play (purchases) and Google Play Games (optional sign-in) receive the data described above, for the purposes described above. We hold no user database. This applies under the privacy laws of every US state, including California.</p>
 
 <h2>12. Your rights</h2>
 <table>
 <tr><th>What you want</th><th>How</th></tr>
 <tr><td>Delete your game progress</td><td>Uninstall the game, or clear the app's storage in your phone's settings</td></tr>
 <tr><td>Stop personalised advertising</td><td>Reset or delete your advertising ID in your phone's settings, or change your consent choice in the game's Settings</td></tr>
-<tr><td>No ads between boards</td><td>Buy "Remove ads": no more ads between boards. You can still choose to watch one for a free hint or a retry, only when you tap Watch ad</td></tr>
+<tr><td>No ads between boards</td><td>Get "Remove ads": no more ads between boards. You can still choose to watch an ad for a hint or a retry, only when you tap a button that says "Watch an ad" with the reward next to it (for example "Watch an ad · +1 hint").</td></tr>
+<tr><td>Turn usage statistics, crash reports and timings off</td><td>Settings → Share anonymous usage stats (not shown in the EU/EEA/UK/Switzerland: always off there)</td></tr>
+<tr><td>Delete usage data about your install</td><td>Turn the switch off and uninstall the game; or write to us</td></tr>
 <tr><td>Ask what we hold about you</td><td>Write to us. The answer will be: nothing, because we run no user database</td></tr>
 </table>
 
@@ -93,5 +116,6 @@ code{background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;font-siz
 
 <h2>14. Contact</h2>
 <p>Questions about this policy: <a href="mailto:noonegames.in@gmail.com">noonegames.in@gmail.com</a></p>
+<p>Terms of Use: <a href="https://noonegames-studio.github.io/terms">noonegames-studio.github.io/terms</a></p>
 </body>
 </html>
